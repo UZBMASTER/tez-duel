@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { getTgContext } from "./tg";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://tez-duel-1.onrender.com";
 
 export default function App() {
   const [status, setStatus] = useState("Yuklanmoqda...");
